@@ -1,0 +1,26 @@
+[
+    {
+        "timestamp": "10:00:01",
+        "service": "payment-api",
+        "level": "INFO",
+        "message": "Payment request received"
+    },
+    {
+        "timestamp": "10:00:02",
+        "service": "payment-api",
+        "level": "ERROR",
+        "message": "Database connection timeout"
+    },
+    {
+        "timestamp": "10:00:03",
+        "service": "payment-api",
+        "level": "ERROR",
+        "message": "Connection pool exhausted"
+    },
+    {
+        "timestamp": "10:00:04",
+        "service": "payment-api",
+        "level": "ERROR",
+        "message": "Payment processing failed"
+    }
+]
