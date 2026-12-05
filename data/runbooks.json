@@ -1,0 +1,21 @@
+[
+    {
+        "issue": "Database connection pool exhausted",
+        "steps": [
+            "Check active database connections",
+            "Identify long-running queries",
+            "Check maximum connection pool size",
+            "Restart connection pool if necessary",
+            "Monitor database connection utilization"
+        ]
+    },
+    {
+        "issue": "High API latency",
+        "steps": [
+            "Check API response time",
+            "Inspect database query performance",
+            "Check CPU and memory utilization",
+            "Review recent deployments"
+        ]
+    }
+]

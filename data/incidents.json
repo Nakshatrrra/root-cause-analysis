@@ -1,0 +1,20 @@
+[
+    {
+        "incident_id": "INC001",
+        "issue": "Database connection pool exhausted",
+        "root_cause": "Maximum database connections reached",
+        "resolution": "Increased connection pool size and optimized queries"
+    },
+    {
+        "incident_id": "INC002",
+        "issue": "Payment API high latency",
+        "root_cause": "Slow database queries",
+        "resolution": "Optimized SQL queries and added indexes"
+    },
+    {
+        "incident_id": "INC003",
+        "issue": "Payment service unavailable",
+        "root_cause": "Database server overload",
+        "resolution": "Restarted database service and reduced concurrent connections"
+    }
+]
